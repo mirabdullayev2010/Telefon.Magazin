@@ -1,0 +1,1 @@
+﻿using TelefonMagazin.Domain.Entities;

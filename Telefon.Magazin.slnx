@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Telefon.Magazin.BLL/Telefon.Magazin.BLL.csproj" Id="8d7474cb-eeda-4115-993c-8be043a5ef0d" />
+  <Project Path="Telefon.Magazin.DAL/Telefon.Magazin.DAL.csproj" Id="815ce885-2526-410e-99da-3349da522389" />
+  <Project Path="Telefon.Magazin.Domain/Telefon.Magazin.Domain.csproj" Id="1c3fc5d5-18fc-4f64-a2c8-55a108911d6f" />
+  <Project Path="Telefon.Magazin.Shared/Telefon.Magazin.Shared.csproj" Id="28bf96e0-5373-4f81-acd7-3363164ec041" />
+  <Project Path="Telefon.Magazin/Telefon.Magazin.csproj" />
+</Solution>
